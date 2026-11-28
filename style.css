@@ -1,3 +1,14 @@
+:root {
+    --black_gray: #464646;
+    --black_trans: #dfdfde20;
+    --white_gray: #43434314;
+    --border_color: #dfdfde20;
+    --color_light: #dfdfde;
+    --text_amora: #C54B8C;
+}
+
+
+
 * {
     padding: 0;
     margin: 0;
@@ -11,16 +22,20 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    background-color: #464646;
-    color: #dfdfde;
+    background-color: var(--color_light);
+    color: var(--black_gray);
     overflow: hidden;
 }
 
 header {
     width: 100%;
     height: 4rem;
-    background-color: #434343;
-    border-bottom: 0.1rem solid #dfdfde20;
+    background-color: var(--color_light);
+    border-bottom: 0.1rem solid var(--white_gray);
+}
+
+h1 {
+    color: var(--text_amora);
 }
 
 main {
@@ -36,7 +51,7 @@ main {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    background-color: black;
+    background-color: var(--white_gray);
 }
 
 .card img {
@@ -52,6 +67,6 @@ main {
 footer {
     width: 100%;
     height: 4rem;
-    background-color: #434343;
-    border-top: 0.1rem solid #dfdfde20;
+    background-color: var(--color_light);
+    border-top: 0.1rem solid var(--white_gray);
 }
