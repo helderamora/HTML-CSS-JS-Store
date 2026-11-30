@@ -15,5 +15,5 @@ app.use(express.json());
 app.use('/users', userRoutes);
 
 app.listen(port, () => {
-    console.log(`🚀 Servidor rodando http://localhost:${port}`);
+    console.log(`🚀 Servidor rodando http://${host}:${port}`);
 });
