@@ -28,14 +28,16 @@ body {
 }
 
 header {
-    width: 100%;
+    width: 100vw;
     height: 4rem;
+    display: flex;
+    align-items: center;
     background-color: var(--color_light);
     border-bottom: 0.1rem solid var(--white_gray);
 }
 
 h1 {
-    color: var(--text_amora);
+    color: var(--black_gray);
 }
 
 main {
@@ -69,4 +71,10 @@ footer {
     height: 4rem;
     background-color: var(--color_light);
     border-top: 0.1rem solid var(--white_gray);
+}
+
+@media screen {
+    #nav, #body, #foot {
+        padding-inline: 20%;
+    }
 }
